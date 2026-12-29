@@ -1,0 +1,2427 @@
+{
+  "total": 136,
+  "counts": {
+    "妓女": 19,
+    "假母・関係者": 6,
+    "客・官人・文人": 46,
+    "住民・その他": 5,
+    "地名・施設": 23,
+    "制度・用語": 37
+  },
+  "items": [
+    {
+      "category": "妓女",
+      "name": "天水仙哥（絳真）",
+      "reading": "",
+      "description": "南曲中の妓女。談謔・歌令に巧みで、常に席糾を務め寬猛を得た。姿容は並とされるが時賢に称揚され、劉覃が大金を費やして召そうとした逸話と鄭休範の贈詩を載せる。",
+      "refs": [
+        "L056",
+        "L057",
+        "L058",
+        "L059",
+        "L060",
+        "L061",
+        "L062",
+        "L063",
+        "L064",
+        "L065",
+        "L066",
+        "L067",
+        "L068",
+        "L069",
+        "L070",
+        "L071",
+        "L072",
+        "L073",
+        "L074",
+        "L075",
+        "L076",
+        "L077",
+        "L078",
+        "L079",
+        "L080",
+        "L081",
+        "L082"
+      ],
+      "refs_compact": "L056–L082",
+      "primary_chapter": "卷上",
+      "primary_subsection": "天水仙哥",
+      "location": "卷上／天水仙哥"
+    },
+    {
+      "category": "妓女",
+      "name": "楚兒（潤娘）",
+      "reading": "",
+      "description": "三曲の尤とされ辯慧、詩句に称すべきものがあった。萬年捕賊官郭鍛に納められたが旧識との交際をやめず、曲江で郭鍛に鞭打たれ、鄭光業と詩を贈答した。",
+      "refs": [
+        "L083",
+        "L084",
+        "L085",
+        "L086",
+        "L087",
+        "L088",
+        "L089",
+        "L090",
+        "L091",
+        "L092",
+        "L093",
+        "L094",
+        "L095",
+        "L096",
+        "L097",
+        "L098",
+        "L099",
+        "L100",
+        "L101",
+        "L102",
+        "L103",
+        "L104",
+        "L105",
+        "L106",
+        "L107",
+        "L108",
+        "L109",
+        "L110",
+        "L111",
+        "L112",
+        "L113",
+        "L114",
+        "L115",
+        "L116"
+      ],
+      "refs_compact": "L083–L116",
+      "primary_chapter": "卷上",
+      "primary_subsection": "楚兒",
+      "location": "卷上／楚兒"
+    },
+    {
+      "category": "妓女",
+      "name": "鄭舉舉",
+      "reading": "",
+      "description": "曲中に住み令章・席糾に巧みで、絳真と互いに席糾を務めた。都知の一人。流品を負い談諧に巧みで朝士の寵を受け、王致君らの宴で鄭禮臣をたしなめた逸話、孫龍光・盧嗣業の詩を載せる。",
+      "refs": [
+        "L117",
+        "L118",
+        "L119",
+        "L120",
+        "L121",
+        "L122",
+        "L123",
+        "L124",
+        "L125",
+        "L126",
+        "L127",
+        "L128",
+        "L129",
+        "L130",
+        "L131",
+        "L132",
+        "L133",
+        "L134",
+        "L135",
+        "L136",
+        "L137",
+        "L138",
+        "L139",
+        "L140",
+        "L141",
+        "L142",
+        "L143",
+        "L144",
+        "L145",
+        "L146",
+        "L147",
+        "L148",
+        "L149",
+        "L150",
+        "L151"
+      ],
+      "refs_compact": "L117–L151",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "妓女",
+      "name": "牙娘",
+      "reading": "",
+      "description": "曲中の流輩の翹楚。性は輕率で人を傷つけることを事とした。醉った夏侯表中の顔を引っ掻き、趙為山が彼女を「郡君」と呼んで寵愛した。",
+      "refs": [
+        "L152",
+        "L153",
+        "L154",
+        "L155",
+        "L156",
+        "L157",
+        "L158",
+        "L159",
+        "L160",
+        "L161",
+        "L162",
+        "L163",
+        "L164",
+        "L165"
+      ],
+      "refs_compact": "L152–L165",
+      "primary_chapter": "卷上",
+      "primary_subsection": "牙娘",
+      "location": "卷上／牙娘"
+    },
+    {
+      "category": "妓女",
+      "name": "顏令賓",
+      "reading": "",
+      "description": "南曲中の妓女。舉止風流で雅を好み、詞句をなし、舉人に歌詩を乞われた。病重く春暮に落花を前に詩を詠み、客に哀挽を求め、死後四章の哀挽詞が歌われ青門外に葬られた。",
+      "refs": [
+        "L166",
+        "L167",
+        "L168",
+        "L169",
+        "L170",
+        "L171",
+        "L172",
+        "L173",
+        "L174",
+        "L175",
+        "L176",
+        "L177",
+        "L178",
+        "L179",
+        "L180",
+        "L181",
+        "L182",
+        "L183",
+        "L184",
+        "L185",
+        "L186",
+        "L187",
+        "L188",
+        "L189",
+        "L190",
+        "L191",
+        "L192",
+        "L193",
+        "L194",
+        "L195",
+        "L196",
+        "L197",
+        "L198",
+        "L199",
+        "L200",
+        "L201",
+        "L202",
+        "L203",
+        "L204",
+        "L205",
+        "L206",
+        "L207",
+        "L208",
+        "L209",
+        "L210",
+        "L211",
+        "L212",
+        "L213",
+        "L214",
+        "L215",
+        "L216",
+        "L217",
+        "L218",
+        "L219",
+        "L220",
+        "L221",
+        "L222",
+        "L223",
+        "L224",
+        "L225",
+        "L226",
+        "L227",
+        "L228",
+        "L229"
+      ],
+      "refs_compact": "L166–L229",
+      "primary_chapter": "卷上",
+      "primary_subsection": "顏令賓",
+      "location": "卷上／顏令賓"
+    },
+    {
+      "category": "妓女",
+      "name": "萊兒（蓬仙）",
+      "reading": "",
+      "description": "楊妙兒の長妓。貌は揚がらず年配だが利口巧言・詼諧に妙。天水光遠との交際、下第を巡る詩の応酬、乱離前に豪家へ聘されて姿を消したこと、假母と仲違いしたことを載せる。",
+      "refs": [
+        "L233",
+        "L235",
+        "L236",
+        "L240",
+        "L242",
+        "L243",
+        "L244",
+        "L248",
+        "L254",
+        "L255",
+        "L264",
+        "L273",
+        "L275",
+        "L276",
+        "L277",
+        "L280"
+      ],
+      "refs_compact": "L233, L235–L236, L240, L242–L244, L248, L254–L255, L264, L273, L275–L277, L280",
+      "primary_chapter": "卷上",
+      "primary_subsection": "楊妙兒",
+      "location": "卷上／楊妙兒"
+    },
+    {
+      "category": "妓女",
+      "name": "永兒（齊卿）",
+      "reading": "",
+      "description": "楊妙兒の次妓。萊兒より婉約で他伎なし。相國・司徒の蕭遘に眷待された。",
+      "refs": [
+        "L277"
+      ],
+      "refs_compact": "L277",
+      "primary_chapter": "卷上",
+      "primary_subsection": "楊妙兒",
+      "location": "卷上／楊妙兒"
+    },
+    {
+      "category": "妓女",
+      "name": "迎兒",
+      "reading": "",
+      "description": "楊妙兒の次妓。容姿に乏しく戲謔も拙く、客に逆らう言葉が多かった。",
+      "refs": [
+        "L279"
+      ],
+      "refs_compact": "L279",
+      "primary_chapter": "卷上",
+      "primary_subsection": "楊妙兒",
+      "location": "卷上／楊妙兒"
+    },
+    {
+      "category": "妓女",
+      "name": "桂兒",
+      "reading": "",
+      "description": "楊妙兒の次妓で最年少。容姿は劣るが萊兒を慕い、逢迎に雅だった。",
+      "refs": [
+        "L280"
+      ],
+      "refs_compact": "L280",
+      "primary_chapter": "卷上",
+      "primary_subsection": "楊妙兒",
+      "location": "卷上／楊妙兒"
+    },
+    {
+      "category": "妓女",
+      "name": "小潤（子美）",
+      "reading": "",
+      "description": "王團兒の長女。若い頃名高く、小天崔垂休が溺惑して大金を費やし、彼女の腿に題記した。",
+      "refs": [
+        "L284",
+        "L286"
+      ],
+      "refs_compact": "L284, L286",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王團兒",
+      "location": "卷上／王團兒"
+    },
+    {
+      "category": "妓女",
+      "name": "福娘（宜之）",
+      "reading": "",
+      "description": "王團兒の次女。明明白白で豊約合度、談論風雅。孫棨と詩を贈答し身請けを望んだが、のち豪家に買い断たれた。本は解梁の人で、幼少時樂工の隣で育ち、過客に連れられ京に入りこの家に売られた過去を語る。",
+      "refs": [
+        "L293",
+        "L302",
+        "L330",
+        "L335",
+        "L362",
+        "L364",
+        "L369",
+        "L559"
+      ],
+      "refs_compact": "L293, L302, L330, L335, L362, L364, L369, L559",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王團兒",
+      "location": "卷上／王團兒"
+    },
+    {
+      "category": "妓女",
+      "name": "小福（能之）",
+      "reading": "",
+      "description": "王團兒の次女。福娘の妹。容姿に乏しいが慧黠。孫棨をからかい、のちに宜之の詩を紅巾に包んで届けた。",
+      "refs": [
+        "L299",
+        "L367",
+        "L369"
+      ],
+      "refs_compact": "L299, L367, L369",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王團兒",
+      "location": "卷上／王團兒"
+    },
+    {
+      "category": "妓女",
+      "name": "俞洛真",
+      "reading": "",
+      "description": "風貌と辯慧を兼ねた妓女。于公の別室に納められ、のち嫁いで復帰した。席糾に巧みで章程に善し。鄭仁表の贈詩、李文遠との逸話、潼關失守前日の題詩を載せる。",
+      "refs": [
+        "L386",
+        "L387",
+        "L388",
+        "L389",
+        "L390",
+        "L391",
+        "L392",
+        "L393",
+        "L394",
+        "L395",
+        "L396",
+        "L397",
+        "L398",
+        "L399",
+        "L400",
+        "L401",
+        "L402",
+        "L403",
+        "L404",
+        "L405",
+        "L406",
+        "L407",
+        "L408",
+        "L409",
+        "L410",
+        "L411",
+        "L412",
+        "L413",
+        "L414",
+        "L415",
+        "L416",
+        "L417",
+        "L418",
+        "L419",
+        "L420"
+      ],
+      "refs_compact": "L386–L420",
+      "primary_chapter": "卷上",
+      "primary_subsection": "俞洛真",
+      "location": "卷上／俞洛真"
+    },
+    {
+      "category": "妓女",
+      "name": "王蘇蘇",
+      "reading": "",
+      "description": "南曲中の妓女。屋室は寬博で卮饌に序あり。女昆仲數人。進士李標の窓の詩に不甘し、筆を執り繼いで嘲り返した。",
+      "refs": [
+        "L421",
+        "L422",
+        "L423",
+        "L424",
+        "L425",
+        "L426",
+        "L427",
+        "L428",
+        "L429",
+        "L430",
+        "L431",
+        "L432",
+        "L433",
+        "L434",
+        "L435",
+        "L436",
+        "L437",
+        "L438"
+      ],
+      "refs_compact": "L421–L438",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王蘇蘇",
+      "location": "卷上／王蘇蘇"
+    },
+    {
+      "category": "妓女",
+      "name": "王蓮蓮（沼容）",
+      "reading": "",
+      "description": "微かに風貌あり。女弟小仙以下數輩は及ばない。假母に郭氏の癖あり、假父に王衍の嫌なしと評される家。諸妓は金銭に貪欲で、客は車服を留められ賃衛で帰った。",
+      "refs": [
+        "L439",
+        "L440",
+        "L441",
+        "L442",
+        "L443",
+        "L444"
+      ],
+      "refs_compact": "L439–L444",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王蓮蓮",
+      "location": "卷上／王蓮蓮"
+    },
+    {
+      "category": "妓女",
+      "name": "小仙",
+      "reading": "",
+      "description": "王蓮蓮の女弟。王蓮蓮に及ばないと評される。",
+      "refs": [
+        "L441"
+      ],
+      "refs_compact": "L441",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王蓮蓮",
+      "location": "卷上／王蓮蓮"
+    },
+    {
+      "category": "妓女",
+      "name": "劉泰娘",
+      "reading": "",
+      "description": "北曲内の小家の女。乱離の春、慈恩寺前で曲江宴へ向かう諸妓と見え、孫棨が門前の樗の詩を題すと翌朝客が門に群がった。",
+      "refs": [
+        "L446",
+        "L447",
+        "L448",
+        "L449",
+        "L450",
+        "L451",
+        "L452",
+        "L453",
+        "L454",
+        "L455",
+        "L456",
+        "L457",
+        "L458"
+      ],
+      "refs_compact": "L446–L458",
+      "primary_chapter": "卷下",
+      "primary_subsection": "劉泰娘",
+      "location": "卷下／劉泰娘"
+    },
+    {
+      "category": "妓女",
+      "name": "張住住",
+      "reading": "",
+      "description": "南曲の小家の女。母の腹女で幼少から敏慧、音律を解した。龐佛奴と結髮の契りを結び、陳小鳳の求婚を拒んで佛奴と密会し、頓知で小鳳を翻弄した。",
+      "refs": [
+        "L459",
+        "L460",
+        "L461",
+        "L462",
+        "L463",
+        "L464",
+        "L465",
+        "L466",
+        "L467",
+        "L468",
+        "L469",
+        "L470",
+        "L471",
+        "L472",
+        "L473",
+        "L474",
+        "L475",
+        "L476",
+        "L477",
+        "L478",
+        "L479",
+        "L480",
+        "L481",
+        "L482",
+        "L483",
+        "L484",
+        "L485",
+        "L486",
+        "L487",
+        "L488",
+        "L489",
+        "L490",
+        "L491",
+        "L492",
+        "L493",
+        "L494",
+        "L495",
+        "L496",
+        "L497",
+        "L498",
+        "L499",
+        "L500",
+        "L501",
+        "L502",
+        "L503",
+        "L504",
+        "L505",
+        "L506",
+        "L507",
+        "L508",
+        "L509",
+        "L510",
+        "L511",
+        "L512",
+        "L513",
+        "L514",
+        "L515",
+        "L516",
+        "L517",
+        "L518",
+        "L519",
+        "L520",
+        "L521",
+        "L522",
+        "L523"
+      ],
+      "refs_compact": "L459–L523",
+      "primary_chapter": "卷下",
+      "primary_subsection": "張住住",
+      "location": "卷下／張住住"
+    },
+    {
+      "category": "妓女",
+      "name": "小福（北曲王團兒の假女）",
+      "reading": "",
+      "description": "北曲の王團兒の假女で鄭九郎に主られた。曲中の盛六子と私通して一子を生み、曲中で歌われた。能之（小福）とは同名の別人。",
+      "refs": [
+        "L495"
+      ],
+      "refs_compact": "L495",
+      "primary_chapter": "卷下",
+      "primary_subsection": "張住住",
+      "location": "卷下／張住住"
+    },
+    {
+      "category": "假母・関係者",
+      "name": "楊妙兒",
+      "reading": "",
+      "description": "前曲、東から第四五家。もと名輩だったが老退して假母となった。居宅は最も寬潔で賓客が集まっていた。長妓萊兒以下四人を載せる。",
+      "refs": [
+        "L230",
+        "L231",
+        "L232",
+        "L233",
+        "L234",
+        "L235",
+        "L236",
+        "L237",
+        "L238",
+        "L239",
+        "L240",
+        "L241",
+        "L242",
+        "L243",
+        "L244",
+        "L245",
+        "L246",
+        "L247",
+        "L248",
+        "L249",
+        "L250",
+        "L251",
+        "L252",
+        "L253",
+        "L254",
+        "L255",
+        "L256",
+        "L257",
+        "L258",
+        "L259",
+        "L260",
+        "L261",
+        "L262",
+        "L263",
+        "L264",
+        "L265",
+        "L266",
+        "L267",
+        "L268",
+        "L269",
+        "L270",
+        "L271",
+        "L272",
+        "L273",
+        "L274",
+        "L275",
+        "L276",
+        "L277",
+        "L278",
+        "L279",
+        "L280"
+      ],
+      "refs_compact": "L230–L280",
+      "primary_chapter": "卷上",
+      "primary_subsection": "楊妙兒",
+      "location": "卷上／楊妙兒"
+    },
+    {
+      "category": "假母・関係者",
+      "name": "王團兒",
+      "reading": "",
+      "description": "前曲、西から第一家の假母。數人の娘を有し、小潤・福娘（宜之）・小福（能之）を載せる。",
+      "refs": [
+        "L281",
+        "L282",
+        "L283",
+        "L284",
+        "L285",
+        "L286",
+        "L287",
+        "L288",
+        "L289",
+        "L290",
+        "L291",
+        "L292",
+        "L293",
+        "L294",
+        "L295",
+        "L296",
+        "L297",
+        "L298",
+        "L299",
+        "L300",
+        "L301",
+        "L302",
+        "L303",
+        "L304",
+        "L305",
+        "L306",
+        "L307",
+        "L308",
+        "L309",
+        "L310",
+        "L311",
+        "L312",
+        "L313",
+        "L314",
+        "L315",
+        "L316",
+        "L317",
+        "L318",
+        "L319",
+        "L320",
+        "L321",
+        "L322",
+        "L323",
+        "L324",
+        "L325",
+        "L326",
+        "L327",
+        "L328",
+        "L329",
+        "L330",
+        "L331",
+        "L332",
+        "L333",
+        "L334",
+        "L335",
+        "L336",
+        "L337",
+        "L338",
+        "L339",
+        "L340",
+        "L341",
+        "L342",
+        "L343",
+        "L344",
+        "L345",
+        "L346",
+        "L347",
+        "L348",
+        "L349",
+        "L350",
+        "L351",
+        "L352",
+        "L353",
+        "L354",
+        "L355",
+        "L356",
+        "L357",
+        "L358",
+        "L359",
+        "L360",
+        "L361",
+        "L362",
+        "L363",
+        "L364",
+        "L365",
+        "L366",
+        "L367",
+        "L368",
+        "L369",
+        "L370",
+        "L371",
+        "L372",
+        "L373",
+        "L374",
+        "L375",
+        "L376",
+        "L377",
+        "L378",
+        "L379",
+        "L380",
+        "L381",
+        "L382",
+        "L383",
+        "L384",
+        "L385"
+      ],
+      "refs_compact": "L281–L385",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王團兒",
+      "location": "卷上／王團兒"
+    },
+    {
+      "category": "假母・関係者",
+      "name": "袁州婆",
+      "reading": "",
+      "description": "嫗。財貨を多く持ち數妓を育てた。衣服器用を多く蓄え三曲中に僦賃し、樂工らもその側に集まった。",
+      "refs": [
+        "L053"
+      ],
+      "refs_compact": "L053",
+      "primary_chapter": "卷上",
+      "primary_subsection": "海論三曲中事",
+      "location": "卷上／海論三曲中事"
+    },
+    {
+      "category": "假母・関係者",
+      "name": "張氏（住住の母）",
+      "reading": "",
+      "description": "張住住の母。住住を腹に宿し、小鳳から納められた三緡を受け取った。",
+      "refs": [
+        "L462",
+        "L488"
+      ],
+      "refs_compact": "L462, L488",
+      "primary_chapter": "卷下",
+      "primary_subsection": "張住住",
+      "location": "卷下／張住住"
+    },
+    {
+      "category": "假母・関係者",
+      "name": "宋嫗（宋媼）",
+      "reading": "",
+      "description": "住住の隣家の老嫗。佛奴の依頼で住住と佛奴の密会を仲介し、のち住住の使いで佛奴に言葉を伝えた。",
+      "refs": [
+        "L476",
+        "L487",
+        "L511"
+      ],
+      "refs_compact": "L476, L487, L511",
+      "primary_chapter": "卷下",
+      "primary_subsection": "張住住",
+      "location": "卷下／張住住"
+    },
+    {
+      "category": "假母・関係者",
+      "name": "劉駝駝",
+      "reading": "",
+      "description": "顏令賓の隣に住む樂工。羌竹を喜び曲詞を能くした。令賓と私通したとの噂があり、哀挽詞數篇を取って柩前で歌わせ、その四章を記憶していた。",
+      "refs": [
+        "L184",
+        "L186",
+        "L224",
+        "L225"
+      ],
+      "refs_compact": "L184, L186, L224–L225",
+      "primary_chapter": "卷上",
+      "primary_subsection": "顏令賓",
+      "location": "卷上／顏令賓"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "鄭詹事",
+      "reading": "",
+      "description": "大中皇帝の愛婿。二度にわたり春闈（禮部試）を掌ったと序にいう。名は原文に記さない。",
+      "refs": [
+        "L002"
+      ],
+      "refs_compact": "L002",
+      "primary_chapter": "序",
+      "primary_subsection": null,
+      "location": "序／-"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "鄭休範（鄭仁表）",
+      "reading": "",
+      "description": "右史。天水仙哥の宴席で贈詩し、俞洛真にも常々詩を贈った。名は仁表、字は休範（原文の注に「仁表」）。",
+      "refs": [
+        "L061",
+        "L401"
+      ],
+      "refs_compact": "L061, L401",
+      "primary_chapter": "卷上",
+      "primary_subsection": "天水仙哥",
+      "location": "卷上／天水仙哥"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "劉覃",
+      "reading": "",
+      "description": "永寧相國劉鄴の愛子。十六七で登第し、廣陵から入舉して輜重數十車・名馬數十匹を連ねた。天水仙哥に大金を費やしたが、彼女の病気を信じずさらに金額を増やした。",
+      "refs": [
+        "L066"
+      ],
+      "refs_compact": "L066",
+      "primary_chapter": "卷上",
+      "primary_subsection": "天水仙哥",
+      "location": "卷上／天水仙哥"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "劉鄴（永寧相國）",
+      "reading": "",
+      "description": "劉覃の父。相國。原文は「永寧相國鄴」。",
+      "refs": [
+        "L066"
+      ],
+      "refs_compact": "L066",
+      "primary_chapter": "卷上",
+      "primary_subsection": "天水仙哥",
+      "location": "卷上／天水仙哥"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "鄭賨",
+      "reading": "",
+      "description": "劉覃の同年先輩。本は吳人。裴贊の推挙で名士と交わり、乾符四年に裴公の助力で及第。劉覃に取り入って維揚幕を求めたが、廉隅を慎まず時輩に棄斥された。",
+      "refs": [
+        "L067",
+        "L068"
+      ],
+      "refs_compact": "L067–L068",
+      "primary_chapter": "卷上",
+      "primary_subsection": "天水仙哥",
+      "location": "卷上／天水仙哥"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "裴公（裴贊）",
+      "reading": "",
+      "description": "鄭賨の注に「裴贊」、また「乾符四年、裴公致其捷」とある。牙娘の記事の「裴公」と同一人物かは原文から確定しない。",
+      "refs": [
+        "L068",
+        "L070",
+        "L160"
+      ],
+      "refs_compact": "L068, L070, L160",
+      "primary_chapter": "卷上",
+      "primary_subsection": "天水仙哥",
+      "location": "卷上／天水仙哥"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "李全",
+      "reading": "",
+      "description": "戶部府吏（原注に「戶部煉子也」）。里中に住み諸妓を制した。劉覃から金花銀榼約二斤の重賂を受け、天水仙哥を兜輿で宴所へ連れて行った。",
+      "refs": [
+        "L079"
+      ],
+      "refs_compact": "L079",
+      "primary_chapter": "卷上",
+      "primary_subsection": "天水仙哥",
+      "location": "卷上／天水仙哥"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "郭鍛",
+      "reading": "",
+      "description": "萬年捕賊官。楚兒を納めて他所に置いた。親仁の諸裔孫で異常に兇忍。楚兒が曲江で光業を招いたのを知り、引きずって馬箠で打った。",
+      "refs": [
+        "L085"
+      ],
+      "refs_compact": "L085",
+      "primary_chapter": "卷上",
+      "primary_subsection": "楚兒",
+      "location": "卷上／楚兒"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "鄭光業（昌國）",
+      "reading": "",
+      "description": "補袞。道で楚兒に会い、翌日その居を訪ねて詩を贈答した。性は疏縱で畏憚せず、附錄に及第年の宴で子女が急死した際、器物を母に与えた話を載せる。",
+      "refs": [
+        "L092",
+        "L568",
+        "L569"
+      ],
+      "refs_compact": "L092, L568–L569",
+      "primary_chapter": "卷上",
+      "primary_subsection": "楚兒",
+      "location": "卷上／楚兒"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "王致君（調）",
+      "reading": "",
+      "description": "左諫。鄭舉舉らの宴に在席。",
+      "refs": [
+        "L121",
+        "L424"
+      ],
+      "refs_compact": "L121, L424",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "鄭禮臣（彀）",
+      "reading": "",
+      "description": "右貂。初めて内庭に入り矜誇してやまなかったが、鄭舉舉にたしなめられ、致君らと共に大いに喜んだ。",
+      "refs": [
+        "L121"
+      ],
+      "refs_compact": "L121",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "孫文府（儲）",
+      "reading": "",
+      "description": "夕拜。鄭舉舉らの宴に在席。",
+      "refs": [
+        "L121"
+      ],
+      "refs_compact": "L121",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "趙為山（崇）",
+      "reading": "",
+      "description": "小天。牙娘を寵愛し「郡君」と呼んだ。内子は孫棨の從母妹で明悟、為山を憚った。原文の注は「崇」。",
+      "refs": [
+        "L121",
+        "L160",
+        "L161",
+        "L162",
+        "L163",
+        "L164",
+        "L165"
+      ],
+      "refs_compact": "L121, L160–L165",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "趙為山（就）",
+      "reading": "",
+      "description": "原文の注に「名就、今字衮求、近白小求、宰臨晉」。崔垂休が小潤の腿に書いたのを見てからかいの詩を贈った。上の趙為山（崇）と同一人物かは未詳。",
+      "refs": [
+        "L286",
+        "L287",
+        "L288"
+      ],
+      "refs_compact": "L286–L288",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王團兒",
+      "location": "卷上／王團兒"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "孫龍光（孫偓）",
+      "reading": "",
+      "description": "狀元。名は偓、文府の弟、乾符五年狀元（原注）。鄭舉舉に惑い、同年らと多くその舍に出入りした。盧嗣業が醵罰錢を訴える詩を贈った。",
+      "refs": [
+        "L130"
+      ],
+      "refs_compact": "L130",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "侯彰臣（潛）",
+      "reading": "",
+      "description": "孫龍光の同年。",
+      "refs": [
+        "L130"
+      ],
+      "refs_compact": "L130",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "杜寧臣（彥殊）",
+      "reading": "",
+      "description": "孫龍光の同年。",
+      "refs": [
+        "L130"
+      ],
+      "refs_compact": "L130",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "崔勛美（昭願）",
+      "reading": "",
+      "description": "孫龍光の同年。",
+      "refs": [
+        "L130"
+      ],
+      "refs_compact": "L130",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "趙延吉（光逢）",
+      "reading": "",
+      "description": "孫龍光の同年。",
+      "refs": [
+        "L130"
+      ],
+      "refs_compact": "L130",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "盧文舉（擇）",
+      "reading": "",
+      "description": "孫龍光の同年。",
+      "refs": [
+        "L130"
+      ],
+      "refs_compact": "L130",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "李茂勛（茂藹弟）",
+      "reading": "",
+      "description": "孫龍光の同年。原注に茂藹の弟。",
+      "refs": [
+        "L130"
+      ],
+      "refs_compact": "L130",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "盧嗣業",
+      "reading": "",
+      "description": "盧簡辭の子。詞藝はあるが操守で称されず、同年の醵罰錢を逃れがちだった。孫龍光に詩を贈り、原注内の詩にも登場する。",
+      "refs": [
+        "L130",
+        "L139"
+      ],
+      "refs_compact": "L130, L139",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "劉文崇",
+      "reading": "",
+      "description": "今左史。及第の年、鄭舉舉に惑った。原注の狀元を劉文崇とするかは原文で明示されない。",
+      "refs": [
+        "L145"
+      ],
+      "refs_compact": "L145",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "李深之",
+      "reading": "",
+      "description": "盧嗣業の詩の原注に登場。鄭舉舉が病気で酒糾を務められなかった宴で、同年に招かれて酒糾を務めた。狀元の詩に嘲られる。",
+      "refs": [
+        "L146",
+        "L148"
+      ],
+      "refs_compact": "L146, L148",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "夏侯表中（澤）",
+      "reading": "",
+      "description": "相國の少子。性は疏猛で言語に拘らず、牙娘に顔を引っ掻かれた。翌日、師門の期集で「子女牙娘抓破澤顒」と厲聲し、同年を驚かせた。甲科に及第。",
+      "refs": [
+        "L155"
+      ],
+      "refs_compact": "L155",
+      "primary_chapter": "卷上",
+      "primary_subsection": "牙娘",
+      "location": "卷上／牙娘"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "崔知之（澹）",
+      "reading": "",
+      "description": "天官侍郎。名は澹、贈詩は内庭にあった頃のものと原注。筵上で福娘（宜之）に詩を贈った。",
+      "refs": [
+        "L294"
+      ],
+      "refs_compact": "L294",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王團兒",
+      "location": "卷上／王團兒"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "崔垂休（徹）",
+      "reading": "",
+      "description": "小天。名は徹、本字は似之、及第時二十歳（原注）。小潤を溺惑して大金を費やし、小潤の腿に題記した。原注に「崔四十」とも。",
+      "refs": [
+        "L285",
+        "L290",
+        "L292"
+      ],
+      "refs_compact": "L285, L290, L292",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王團兒",
+      "location": "卷上／王團兒"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "于公（琮）",
+      "reading": "",
+      "description": "左揆。廣德公主を尚した。俞洛真を別室に納めることを許したが、のち洛真は追い出された。",
+      "refs": [
+        "L388",
+        "L389",
+        "L390"
+      ],
+      "refs_compact": "L388–L390",
+      "primary_chapter": "卷上",
+      "primary_subsection": "俞洛真",
+      "location": "卷上／俞洛真"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "廣德公主",
+      "reading": "",
+      "description": "宣宗の女、于公の妻。賢淑の誉れがあった。",
+      "refs": [
+        "L389"
+      ],
+      "refs_compact": "L389",
+      "primary_chapter": "卷上",
+      "primary_subsection": "俞洛真",
+      "location": "卷上／俞洛真"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "于梲",
+      "reading": "",
+      "description": "于公の從子。原文の注に「梲、珠之子」。于公の柄國時、權を用いた。振州司戶に貶され、のち改名して應舉した。",
+      "refs": [
+        "L390"
+      ],
+      "refs_compact": "L390",
+      "primary_chapter": "卷上",
+      "primary_subsection": "俞洛真",
+      "location": "卷上／俞洛真"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "令孜",
+      "reading": "",
+      "description": "原文の表記のまま。俞洛真の記事に「今左廣令孜門」とあり、宦官・田令孜を指すと見られるが、原文は姓を明記しない。",
+      "refs": [
+        "L393"
+      ],
+      "refs_compact": "L393",
+      "primary_chapter": "卷上",
+      "primary_subsection": "俞洛真",
+      "location": "卷上／俞洛真"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "李文遠（渭→浣）",
+      "reading": "",
+      "description": "進士。李渥の弟、その年初めて舉し、名を浣に改めた（原注）。俞洛真を訪れて一見慕い、孫棨の戯詩の後、潼關失守の報に遭遇した。",
+      "refs": [
+        "L406",
+        "L407",
+        "L408",
+        "L414",
+        "L415",
+        "L417",
+        "L420"
+      ],
+      "refs_compact": "L406–L408, L414–L415, L417, L420",
+      "primary_chapter": "卷上",
+      "primary_subsection": "俞洛真",
+      "location": "卷上／俞洛真"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "李標",
+      "reading": "",
+      "description": "進士。李英公李勣の後と自称し、王致君の門下に久しかった。王蘇蘇の家で窓に詩を題し、蘇蘇に嘲り返された。",
+      "refs": [
+        "L424"
+      ],
+      "refs_compact": "L424",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王蘇蘇",
+      "location": "卷上／王蘇蘇"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "王式（王金吾）",
+      "reading": "",
+      "description": "故山南相國王起の子。少時狂逸で北里に通い、醉って後から来た者を床下に避け、その者が首を斬られるのを免れた。附錄「北里不測堪戒二事」の一。",
+      "refs": [
+        "L543",
+        "L545"
+      ],
+      "refs_compact": "L543, L545",
+      "primary_chapter": "附錄",
+      "primary_subsection": "北里不測堪戒二事",
+      "location": "附錄／北里不測堪戒二事"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "令狐滈（令狐博士）",
+      "reading": "",
+      "description": "宰相の子で貢士の頃、北里に通った。親戚の集会と告げられて外に出た際、仮母と女が醉人を殺して室後に埋めるのを密かに覗き、のち京尹に告発したがその家はすでに失所在だった。附錄の一。",
+      "refs": [
+        "L543",
+        "L550",
+        "L552"
+      ],
+      "refs_compact": "L543, L550, L552",
+      "primary_chapter": "附錄",
+      "primary_subsection": "北里不測堪戒二事",
+      "location": "附錄／北里不測堪戒二事"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "裴思謙",
+      "reading": "",
+      "description": "狀元。及第後、紅箋の名紙十數枚を作って平康里に詣で泊まり、翌朝詩を賦した。",
+      "refs": [
+        "L561",
+        "L562"
+      ],
+      "refs_compact": "L561–L562",
+      "primary_chapter": "附錄",
+      "primary_subsection": "裴思謙狀元",
+      "location": "附錄／裴思謙狀元"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "楊汝士",
+      "reading": "",
+      "description": "尚書、東川節度使。子・知溫の及第を祝う家宴で營妓を集め、紅綾一匹を与えて詩を詠んだ。",
+      "refs": [
+        "L571",
+        "L572"
+      ],
+      "refs_compact": "L571–L572",
+      "primary_chapter": "附錄",
+      "primary_subsection": "楊汝士尚書",
+      "location": "附錄／楊汝士尚書"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "楊知溫",
+      "reading": "",
+      "description": "楊汝士の子。及第し、父の家宴で祝われた。",
+      "refs": [
+        "L572"
+      ],
+      "refs_compact": "L572",
+      "primary_chapter": "附錄",
+      "primary_subsection": "楊汝士尚書",
+      "location": "附錄／楊汝士尚書"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "鄭合敬",
+      "reading": "",
+      "description": "先輩。及第後、平康里に宿って詩を詠んだ。",
+      "refs": [
+        "L578",
+        "L579"
+      ],
+      "refs_compact": "L578–L579",
+      "primary_chapter": "附錄",
+      "primary_subsection": "鄭合敬先輩",
+      "location": "附錄／鄭合敬先輩"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "胡證",
+      "reading": "",
+      "description": "尚書。質狀魁偉、膂力絶人で、裴晉公度と同年。北里の宴で軍士らに凌轢された裴度を救い、鐵燈臺を膝上に横たえて酒令で軍士らを畏服させた。附錄の一。",
+      "refs": [
+        "L525",
+        "L526"
+      ],
+      "refs_compact": "L525–L526",
+      "primary_chapter": "附錄",
+      "primary_subsection": "胡證尚書",
+      "location": "附錄／胡證尚書"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "裴度（裴晉公）",
+      "reading": "",
+      "description": "晉公。胡證と同年。北里で狎遊中に兩軍力士十數輩に凌轢され、密かに胡證を呼んで救われた。",
+      "refs": [
+        "L526"
+      ],
+      "refs_compact": "L526",
+      "primary_chapter": "附錄",
+      "primary_subsection": "胡證尚書",
+      "location": "附錄／胡證尚書"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "顏生・子祚生",
+      "reading": "",
+      "description": "原文「顏子生祚生之間」（句読不詳）。「顏生」「子祚生」と読むか、人名の同定・係り方は未詳のため、原文の語をそのまま残す。",
+      "refs": [
+        "L539"
+      ],
+      "refs_compact": "L539",
+      "primary_chapter": "附錄",
+      "primary_subsection": "北里不測堪戒二事",
+      "location": "附錄／北里不測堪戒二事"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "蕭遘（蕭司徒）",
+      "reading": "",
+      "description": "相國・司徒。在翰苑の時、永兒を甚だ眷待し、知聞の間で宴を設ける際は必ず彼女を占めた。",
+      "refs": [
+        "L278"
+      ],
+      "refs_compact": "L278",
+      "primary_chapter": "卷上",
+      "primary_subsection": "楊妙兒",
+      "location": "卷上／楊妙兒"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "韋宙",
+      "reading": "",
+      "description": "相國。福娘（宜之）の話に、その子が宜之を娶ったとある。",
+      "refs": [
+        "L381"
+      ],
+      "refs_compact": "L381",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王團兒",
+      "location": "卷上／王團兒"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "衛增",
+      "reading": "",
+      "description": "常侍。福娘（宜之）の話に、その子が宜之を娶ったとある。",
+      "refs": [
+        "L381"
+      ],
+      "refs_compact": "L381",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王團兒",
+      "location": "卷上／王團兒"
+    },
+    {
+      "category": "客・官人・文人",
+      "name": "令坤・敬瑄",
+      "reading": "",
+      "description": "原文「時街使令坤為敬瑄」。令坤を街使の名、敬瑄をその宴の主と見て読むが、句読・同定は未詳。敬瑄は宦官の陳敬瑄かと推定されうるが、原文は姓を明記しない。",
+      "refs": [
+        "L365"
+      ],
+      "refs_compact": "L365",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王團兒",
+      "location": "卷上／王團兒"
+    },
+    {
+      "category": "住民・その他",
+      "name": "龐佛奴",
+      "reading": "",
+      "description": "張住住の隣に住み同歳。聰警で住住と相悅し、結髮の契りを結んだ。徐邸に傭書し、徐邸の將に憐れまれて職名を得、終に禮を以て住住を聘した。",
+      "refs": [
+        "L463",
+        "L464",
+        "L467",
+        "L468",
+        "L470",
+        "L472",
+        "L475",
+        "L476",
+        "L478",
+        "L481",
+        "L485",
+        "L486",
+        "L491",
+        "L492",
+        "L502",
+        "L503",
+        "L511",
+        "L522"
+      ],
+      "refs_compact": "L463–L464, L467–L468, L470, L472, L475–L476, L478, L481, L485–L486, L491–L492, L502–L503, L511, L522",
+      "primary_chapter": "卷下",
+      "primary_subsection": "張住住",
+      "location": "卷下／張住住"
+    },
+    {
+      "category": "住民・その他",
+      "name": "陳小鳳",
+      "reading": "",
+      "description": "住住の里の南に住む平康の富家。住住を聘そうと薄幣を納め、三月五日を約したが、住住の計略に欺かれた。のち家事は日々傾いた。",
+      "refs": [
+        "L465",
+        "L482",
+        "L488",
+        "L490",
+        "L493",
+        "L500",
+        "L501",
+        "L509",
+        "L510",
+        "L513",
+        "L521",
+        "L523"
+      ],
+      "refs_compact": "L465, L482, L488, L490, L493, L500–L501, L509–L510, L513, L521, L523",
+      "primary_chapter": "卷下",
+      "primary_subsection": "張住住",
+      "location": "卷下／張住住"
+    },
+    {
+      "category": "住民・その他",
+      "name": "盛六子",
+      "reading": "",
+      "description": "曲中の者。王團兒の假女・小福と私通し一子を生んだと曲中で歌われる。",
+      "refs": [
+        "L495",
+        "L498"
+      ],
+      "refs_compact": "L495, L498",
+      "primary_chapter": "卷下",
+      "primary_subsection": "張住住",
+      "location": "卷下／張住住"
+    },
+    {
+      "category": "住民・その他",
+      "name": "鄭九郎",
+      "reading": "",
+      "description": "北曲の王團兒の假女・小福を主った客。盛六子との子を滎陽が厚く撫でたと歌われる。",
+      "refs": [
+        "L495",
+        "L498"
+      ],
+      "refs_compact": "L495, L498",
+      "primary_chapter": "卷下",
+      "primary_subsection": "張住住",
+      "location": "卷下／張住住"
+    },
+    {
+      "category": "住民・その他",
+      "name": "田小福",
+      "reading": "",
+      "description": "前曲の小鐵爐に住む売馬の者。住住の頓知で、佛奴の雄雞の足を折ったと噂され、佛奴の父に殴られた。",
+      "refs": [
+        "L503",
+        "L504"
+      ],
+      "refs_compact": "L503–L504",
+      "primary_chapter": "卷下",
+      "primary_subsection": "張住住",
+      "location": "卷下／張住住"
+    },
+    {
+      "category": "地名・施設",
+      "name": "長安",
+      "reading": "ちょうあん",
+      "description": "唐の都。北里・平康里・曲江などすべて長安城内の地名。",
+      "refs": [
+        "L002",
+        "L072",
+        "L223",
+        "L537"
+      ],
+      "refs_compact": "L002, L072, L223, L537",
+      "primary_chapter": "序",
+      "primary_subsection": null,
+      "location": "序／-"
+    },
+    {
+      "category": "地名・施設",
+      "name": "平康里（平康坊）",
+      "reading": "へいこうり",
+      "description": "長安の里坊名。諸妓が住み、北門を入って東へ回る三曲が妓女の集住地。原文は主に「平康里」と表記する。",
+      "refs": [
+        "L011",
+        "L025",
+        "L493",
+        "L562",
+        "L579"
+      ],
+      "refs_compact": "L011, L025, L493, L562, L579",
+      "primary_chapter": "序",
+      "primary_subsection": null,
+      "location": "序／-"
+    },
+    {
+      "category": "地名・施設",
+      "name": "北里",
+      "reading": "ほくり",
+      "description": "平康里北門内の東回三曲一帯。本書の題名のもと。",
+      "refs": [
+        "L016",
+        "L046",
+        "L536",
+        "L542"
+      ],
+      "refs_compact": "L016, L046, L536, L542",
+      "primary_chapter": "序",
+      "primary_subsection": null,
+      "location": "序／-"
+    },
+    {
+      "category": "地名・施設",
+      "name": "三曲",
+      "reading": "さんきょく",
+      "description": "北里の南曲・中曲・北曲。原文は「入北門、東回三曲」といい、上等は南曲・中曲、循牆の一曲は卑屑の妓が住む。",
+      "refs": [
+        "L024",
+        "L026",
+        "L044",
+        "L053",
+        "L084"
+      ],
+      "refs_compact": "L024, L026, L044, L053, L084",
+      "primary_chapter": "卷上",
+      "primary_subsection": "海論三曲中事",
+      "location": "卷上／海論三曲中事"
+    },
+    {
+      "category": "地名・施設",
+      "name": "南曲",
+      "reading": "なんきょく",
+      "description": "三曲の一。上等妓の集住地で、門前は十字街に通じる。天水仙哥・顏令賓・王蘇蘇・張住住らが住む。",
+      "refs": [
+        "L027",
+        "L029",
+        "L057",
+        "L167",
+        "L422",
+        "L460"
+      ],
+      "refs_compact": "L027, L029, L057, L167, L422, L460",
+      "primary_chapter": "卷上",
+      "primary_subsection": "海論三曲中事",
+      "location": "卷上／海論三曲中事"
+    },
+    {
+      "category": "地名・施設",
+      "name": "中曲",
+      "reading": "ちゅうきょく",
+      "description": "三曲の一。上等妓の集住地。鄭舉舉・牙娘らが住む。",
+      "refs": [
+        "L027",
+        "L029"
+      ],
+      "refs_compact": "L027, L029",
+      "primary_chapter": "卷上",
+      "primary_subsection": "海論三曲中事",
+      "location": "卷上／海論三曲中事"
+    },
+    {
+      "category": "地名・施設",
+      "name": "北曲",
+      "reading": "ほっきょく",
+      "description": "三曲の一。循牆の一曲とされ下等の妓が住む。劉泰娘の住む地、また王團兒の假女・小福の一件でも言及される。",
+      "refs": [
+        "L447",
+        "L495"
+      ],
+      "refs_compact": "L447, L495",
+      "primary_chapter": "卷下",
+      "primary_subsection": "劉泰娘",
+      "location": "卷下／劉泰娘"
+    },
+    {
+      "category": "地名・施設",
+      "name": "循牆一曲",
+      "reading": "",
+      "description": "三曲のうち壁に沿った下等の曲。北曲に当たると見られる。卑屑の妓が住み、南曲・中曲から軽斥された。",
+      "refs": [
+        "L028"
+      ],
+      "refs_compact": "L028",
+      "primary_chapter": "卷上",
+      "primary_subsection": "海論三曲中事",
+      "location": "卷上／海論三曲中事"
+    },
+    {
+      "category": "地名・施設",
+      "name": "十字街",
+      "reading": "",
+      "description": "南曲・中曲の門前に通じる街路。初めて館閣に入る者が密かに遊んだ。",
+      "refs": [
+        "L029"
+      ],
+      "refs_compact": "L029",
+      "primary_chapter": "卷上",
+      "primary_subsection": "海論三曲中事",
+      "location": "卷上／海論三曲中事"
+    },
+    {
+      "category": "地名・施設",
+      "name": "保唐寺",
+      "reading": "ほとうじ",
+      "description": "平康里南街の寺。講席があり、毎月八日に諸妓が假母へ一緡を納めて外出し聽講した。三・八の日に士子が極めて多かった。",
+      "refs": [
+        "L049",
+        "L052"
+      ],
+      "refs_compact": "L049, L052",
+      "primary_chapter": "卷上",
+      "primary_subsection": "海論三曲中事",
+      "location": "卷上／海論三曲中事"
+    },
+    {
+      "category": "地名・施設",
+      "name": "宣陽",
+      "reading": "せんよう",
+      "description": "長安の坊名と見られる。顏令賓が病中、宣陽・親仁方面へ詩を持って行かせた。宣陽彩纈鋪の所在地。",
+      "refs": [
+        "L177",
+        "L364"
+      ],
+      "refs_compact": "L177, L364",
+      "primary_chapter": "卷上",
+      "primary_subsection": "顏令賓",
+      "location": "卷上／顏令賓"
+    },
+    {
+      "category": "地名・施設",
+      "name": "親仁",
+      "reading": "しんじん",
+      "description": "長安の坊名と見られる。郭鍛の一族の本貫的名号、鄭光業が馬を奪われる混乱の地、曲陽から戻る孫棨の地。",
+      "refs": [
+        "L089",
+        "L177",
+        "L419"
+      ],
+      "refs_compact": "L089, L177, L419",
+      "primary_chapter": "卷上",
+      "primary_subsection": "楚兒",
+      "location": "卷上／楚兒"
+    },
+    {
+      "category": "地名・施設",
+      "name": "宣陽彩纈鋪",
+      "reading": "",
+      "description": "宣陽の彩色織物の店。女傭の話として、張言が街使郎官のために宴を設け、張即宜之所主（張言が宜之の身元を引き受けている者）だと語られる。",
+      "refs": [
+        "L364"
+      ],
+      "refs_compact": "L364",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王團兒",
+      "location": "卷上／王團兒"
+    },
+    {
+      "category": "地名・施設",
+      "name": "曲江",
+      "reading": "きょっこう",
+      "description": "長安城南東の名勝。春の宴遊の地。楚兒が郭鍛と行き、劉泰娘は曲江宴に向かう妓女らを慈恩寺前で見た。",
+      "refs": [
+        "L091",
+        "L103",
+        "L449"
+      ],
+      "refs_compact": "L091, L103, L449",
+      "primary_chapter": "卷上",
+      "primary_subsection": "楚兒",
+      "location": "卷上／楚兒"
+    },
+    {
+      "category": "地名・施設",
+      "name": "慈恩寺",
+      "reading": "じおんじ",
+      "description": "大慈恩寺。曲江宴へ向かう妓女たちが前で下車した地。慈恩塔下の題詩でも知られる。",
+      "refs": [
+        "L288",
+        "L449"
+      ],
+      "refs_compact": "L288, L449",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王團兒",
+      "location": "卷上／王團兒"
+    },
+    {
+      "category": "地名・施設",
+      "name": "青門",
+      "reading": "せいもん",
+      "description": "長安の東門外。顏令賓の埋葬地（原文「青門外」）。",
+      "refs": [
+        "L185"
+      ],
+      "refs_compact": "L185",
+      "primary_chapter": "卷上",
+      "primary_subsection": "顏令賓",
+      "location": "卷上／顏令賓"
+    },
+    {
+      "category": "地名・施設",
+      "name": "安遠門",
+      "reading": "",
+      "description": "長安の門。萊兒を嘲る詩に「適來安遠門前見」とある。",
+      "refs": [
+        "L246"
+      ],
+      "refs_compact": "L246",
+      "primary_chapter": "卷上",
+      "primary_subsection": "楊妙兒",
+      "location": "卷上／楊妙兒"
+    },
+    {
+      "category": "地名・施設",
+      "name": "安上門",
+      "reading": "",
+      "description": "長安の門。李文遠が題詩を撤去しようと向かう途中、ここで潼關失守の報を聞いた。",
+      "refs": [
+        "L416"
+      ],
+      "refs_compact": "L416",
+      "primary_chapter": "卷上",
+      "primary_subsection": "俞洛真",
+      "location": "卷上／俞洛真"
+    },
+    {
+      "category": "地名・施設",
+      "name": "潼關",
+      "reading": "とうかん",
+      "description": "關中東の要衝。中和元年（881）の黃巣軍入城に伴う「潼關失守」の報が、亂離前日の記事に現れる。",
+      "refs": [
+        "L416"
+      ],
+      "refs_compact": "L416",
+      "primary_chapter": "卷上",
+      "primary_subsection": "俞洛真",
+      "location": "卷上／俞洛真"
+    },
+    {
+      "category": "地名・施設",
+      "name": "曲水",
+      "reading": "",
+      "description": "上巳の禊を行う水辺。孫棨が親知と禊した際、隣棚の絲竹を聞いて宜之と母を見た。",
+      "refs": [
+        "L361"
+      ],
+      "refs_compact": "L361",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王團兒",
+      "location": "卷上／王團兒"
+    },
+    {
+      "category": "地名・施設",
+      "name": "東洛",
+      "reading": "とうらく",
+      "description": "洛陽。孫棨が夏に東の洛陽へ赴いた。",
+      "refs": [
+        "L045"
+      ],
+      "refs_compact": "L045",
+      "primary_chapter": "卷上",
+      "primary_subsection": "海論三曲中事",
+      "location": "卷上／海論三曲中事"
+    },
+    {
+      "category": "地名・施設",
+      "name": "廣陵",
+      "reading": "こうりょう",
+      "description": "揚州。劉覃が入舉のため出発した地。",
+      "refs": [
+        "L066"
+      ],
+      "refs_compact": "L066",
+      "primary_chapter": "卷上",
+      "primary_subsection": "天水仙哥",
+      "location": "卷上／天水仙哥"
+    },
+    {
+      "category": "地名・施設",
+      "name": "維揚",
+      "reading": "いよう",
+      "description": "揚州の異称。鄭賨が劉覃に請うて求めた幕府の地。",
+      "refs": [
+        "L070"
+      ],
+      "refs_compact": "L070",
+      "primary_chapter": "卷上",
+      "primary_subsection": "天水仙哥",
+      "location": "卷上／天水仙哥"
+    },
+    {
+      "category": "制度・用語",
+      "name": "教坊",
+      "reading": "きょうぼう",
+      "description": "宮廷の音樂・歌舞を司る官署。京中の飲妓は籍が教坊に屬し、朝士の宴でも諸曹署の行牒が必要だった。宜之は「未だ教坊籍に繫ひれず」と語る。",
+      "refs": [
+        "L009",
+        "L347"
+      ],
+      "refs_compact": "L009, L347",
+      "primary_chapter": "序",
+      "primary_subsection": null,
+      "location": "序／-"
+    },
+    {
+      "category": "制度・用語",
+      "name": "飲妓",
+      "reading": "いんぎ",
+      "description": "酒宴に招かれて歌・舞・酒令を務める妓女。籍は教坊に屬した。",
+      "refs": [
+        "L009",
+        "L045"
+      ],
+      "refs_compact": "L009, L045",
+      "primary_chapter": "序",
+      "primary_subsection": null,
+      "location": "序／-"
+    },
+    {
+      "category": "制度・用語",
+      "name": "行牒",
+      "reading": "こうちょう",
+      "description": "官署が出す召喚・移動の文書。朝士が妓女を他處へ招くには諸曹署の行牒が必要で、新進士の宴では追って行牒を下させた。",
+      "refs": [
+        "L009",
+        "L010"
+      ],
+      "refs_compact": "L009–L010",
+      "primary_chapter": "序",
+      "primary_subsection": null,
+      "location": "序／-"
+    },
+    {
+      "category": "制度・用語",
+      "name": "下牒",
+      "reading": "げちょう",
+      "description": "文書を下すこと。妓女が里の外へ出る際、約人と同行するときは牒を下してもらい假母に資を納めた。",
+      "refs": [
+        "L051"
+      ],
+      "refs_compact": "L051",
+      "primary_chapter": "卷上",
+      "primary_subsection": "海論三曲中事",
+      "location": "卷上／海論三曲中事"
+    },
+    {
+      "category": "制度・用語",
+      "name": "假母",
+      "reading": "かぼ",
+      "description": "妓女の養母・管理母。多くは衰退した元妓女がなり、妓女の身代金を管理し外出を統制した。俗に「爆炭」と呼んだ（原注）。",
+      "refs": [
+        "L033",
+        "L040",
+        "L050",
+        "L051",
+        "L231",
+        "L275",
+        "L276",
+        "L283",
+        "L442"
+      ],
+      "refs_compact": "L033, L040, L050–L051, L231, L275–L276, L283, L442",
+      "primary_chapter": "卷上",
+      "primary_subsection": "海論三曲中事",
+      "location": "卷上／海論三曲中事"
+    },
+    {
+      "category": "制度・用語",
+      "name": "爆炭",
+      "reading": "",
+      "description": "假母の俗呼（原注）。語源は不明と原注も言う。",
+      "refs": [
+        "L034"
+      ],
+      "refs_compact": "L034",
+      "primary_chapter": "卷上",
+      "primary_subsection": "海論三曲中事",
+      "location": "卷上／海論三曲中事"
+    },
+    {
+      "category": "制度・用語",
+      "name": "假父",
+      "reading": "",
+      "description": "王蓮蓮の家にいう假の父。原文「假父無王衍之嫌」。",
+      "refs": [
+        "L442",
+        "L444"
+      ],
+      "refs_compact": "L442, L444",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王蓮蓮",
+      "location": "卷上／王蓮蓮"
+    },
+    {
+      "category": "制度・用語",
+      "name": "妙客",
+      "reading": "",
+      "description": "原注の語。三曲中の遊惰の徒が諸倡に豢養されて呼ばれたもの。",
+      "refs": [
+        "L044"
+      ],
+      "refs_compact": "L044",
+      "primary_chapter": "卷上",
+      "primary_subsection": "海論三曲中事",
+      "location": "卷上／海論三曲中事"
+    },
+    {
+      "category": "制度・用語",
+      "name": "席糾",
+      "reading": "せききゅう",
+      "description": "宴席の進行・酒令を司る妓女。天水仙哥・鄭舉舉・俞洛真らが務めた。",
+      "refs": [
+        "L059",
+        "L118",
+        "L400"
+      ],
+      "refs_compact": "L059, L118, L400",
+      "primary_chapter": "卷上",
+      "primary_subsection": "天水仙哥",
+      "location": "卷上／天水仙哥"
+    },
+    {
+      "category": "制度・用語",
+      "name": "酒糾",
+      "reading": "",
+      "description": "酒宴の進行役。鄭舉舉が病気の時、李深之が代わりを務めた。",
+      "refs": [
+        "L146"
+      ],
+      "refs_compact": "L146",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "制度・用語",
+      "name": "都知",
+      "reading": "とち",
+      "description": "曲内の妓女の頭目。諸妓を分管し追召を勻齊にした。鄭舉舉・絳真がこれに当たると原注は言う。",
+      "refs": [
+        "L131",
+        "L142",
+        "L143",
+        "L151"
+      ],
+      "refs_compact": "L131, L142–L143, L151",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "制度・用語",
+      "name": "進士",
+      "reading": "しんし",
+      "description": "科挙の進士科。及第者・新進士を指す。大中帝の儒術尊重以來とくに盛んになったと序はいう。",
+      "refs": [
+        "L004",
+        "L010",
+        "L011",
+        "L235",
+        "L406",
+        "L424"
+      ],
+      "refs_compact": "L004, L010–L011, L235, L406, L424",
+      "primary_chapter": "序",
+      "primary_subsection": null,
+      "location": "序／-"
+    },
+    {
+      "category": "制度・用語",
+      "name": "舉子",
+      "reading": "きょし",
+      "description": "科挙を受ける者。進士・新及第進士・三司幕府の官らと共に北里に出入りした。",
+      "refs": [
+        "L002",
+        "L011",
+        "L046",
+        "L346",
+        "L556"
+      ],
+      "refs_compact": "L002, L011, L046, L346, L556",
+      "primary_chapter": "序",
+      "primary_subsection": null,
+      "location": "序／-"
+    },
+    {
+      "category": "制度・用語",
+      "name": "舉人",
+      "reading": "きょじん",
+      "description": "科挙の受験者。顏令賓は新第の郎君・舉人に詩を届けさせた。",
+      "refs": [
+        "L169",
+        "L177"
+      ],
+      "refs_compact": "L169, L177",
+      "primary_chapter": "卷上",
+      "primary_subsection": "顏令賓",
+      "location": "卷上／顏令賓"
+    },
+    {
+      "category": "制度・用語",
+      "name": "同年",
+      "reading": "どうねん",
+      "description": "同じ年に及第した者たち。宴遊・醵罰錢・贈答の関係を結んだ。",
+      "refs": [
+        "L006",
+        "L067",
+        "L070",
+        "L130",
+        "L138",
+        "L141",
+        "L146",
+        "L157",
+        "L159",
+        "L526",
+        "L569"
+      ],
+      "refs_compact": "L006, L067, L070, L130, L138, L141, L146, L157, L159, L526, L569",
+      "primary_chapter": "序",
+      "primary_subsection": null,
+      "location": "序／-"
+    },
+    {
+      "category": "制度・用語",
+      "name": "狀元",
+      "reading": "じょうげん",
+      "description": "進士科の首席及第者。孫龍光・裴思謙らを指す。",
+      "refs": [
+        "L130",
+        "L147",
+        "L561",
+        "L562",
+        "L584"
+      ],
+      "refs_compact": "L130, L147, L561–L562, L584",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "制度・用語",
+      "name": "探花使",
+      "reading": "たんかし",
+      "description": "及第者の中から同年の俊少者を兩街の探花使に選び、宴遊を煽った慣行。",
+      "refs": [
+        "L006"
+      ],
+      "refs_compact": "L006",
+      "primary_chapter": "序",
+      "primary_subsection": null,
+      "location": "序／-"
+    },
+    {
+      "category": "制度・用語",
+      "name": "春闈",
+      "reading": "しゅんい",
+      "description": "春の科挙試驗（禮部試）。合格発表後、天官氏が春闈宴を設けた。",
+      "refs": [
+        "L002",
+        "L007"
+      ],
+      "refs_compact": "L002, L007",
+      "primary_chapter": "序",
+      "primary_subsection": null,
+      "location": "序／-"
+    },
+    {
+      "category": "制度・用語",
+      "name": "天官氏",
+      "reading": "てんかんし",
+      "description": "吏部（天官）の長官。春闈の合格者に春闈宴を設けた。",
+      "refs": [
+        "L007"
+      ],
+      "refs_compact": "L007",
+      "primary_chapter": "序",
+      "primary_subsection": null,
+      "location": "序／-"
+    },
+    {
+      "category": "制度・用語",
+      "name": "三司幕府",
+      "reading": "さんしばくふ",
+      "description": "三司の幕府に屬する者。未だ朝籍を通ぜず館殿に直しない者として北里に出入りできた。",
+      "refs": [
+        "L011"
+      ],
+      "refs_compact": "L011",
+      "primary_chapter": "序",
+      "primary_subsection": null,
+      "location": "序／-"
+    },
+    {
+      "category": "制度・用語",
+      "name": "朝籍",
+      "reading": "ちょうせき",
+      "description": "朝廷の官籍。これを通じた者は妓女のもとへ行く対象から外された。",
+      "refs": [
+        "L011"
+      ],
+      "refs_compact": "L011",
+      "primary_chapter": "序",
+      "primary_subsection": null,
+      "location": "序／-"
+    },
+    {
+      "category": "制度・用語",
+      "name": "館殿",
+      "reading": "かんでん",
+      "description": "館閣・殿中の官職。未だ館殿に直しない者が北里に出入りした。",
+      "refs": [
+        "L011"
+      ],
+      "refs_compact": "L011",
+      "primary_chapter": "序",
+      "primary_subsection": null,
+      "location": "序／-"
+    },
+    {
+      "category": "制度・用語",
+      "name": "表德",
+      "reading": "ひょうとく",
+      "description": "人の字（あざな）を呼ぶこと。公卿以下みな妓女を表德で呼んだ。",
+      "refs": [
+        "L013"
+      ],
+      "refs_compact": "L013",
+      "primary_chapter": "序",
+      "primary_subsection": null,
+      "location": "序／-"
+    },
+    {
+      "category": "制度・用語",
+      "name": "行第",
+      "reading": "こうだい",
+      "description": "兄弟姉妹の順序による呼称。妓女らはみな假母の姓を冒し、女弟・女兄と呼び合って行第を付けた。",
+      "refs": [
+        "L040"
+      ],
+      "refs_compact": "L040",
+      "primary_chapter": "卷上",
+      "primary_subsection": "海論三曲中事",
+      "location": "卷上／海論三曲中事"
+    },
+    {
+      "category": "制度・用語",
+      "name": "買斷",
+      "reading": "ばいだん",
+      "description": "富豪が妓女の母に日ごとに一緡を納めて専有する慣行。官使は免れず客の接待はしなくなると原注はいう。",
+      "refs": [
+        "L359"
+      ],
+      "refs_compact": "L359",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王團兒",
+      "location": "卷上／王團兒"
+    },
+    {
+      "category": "制度・用語",
+      "name": "緡",
+      "reading": "",
+      "description": "銭の単位。假母に一緡を納めて寺へ出る、富豪が日ごとに一緡を納める（買斷）など。",
+      "refs": [
+        "L050",
+        "L077",
+        "L359",
+        "L488"
+      ],
+      "refs_compact": "L050, L077, L359, L488",
+      "primary_chapter": "卷上",
+      "primary_subsection": "海論三曲中事",
+      "location": "卷上／海論三曲中事"
+    },
+    {
+      "category": "制度・用語",
+      "name": "鍰",
+      "reading": "",
+      "description": "原文の金額単位。飲酒はおおむね三鍰、燭を継ぐと倍にした。",
+      "refs": [
+        "L055"
+      ],
+      "refs_compact": "L055",
+      "primary_chapter": "卷上",
+      "primary_subsection": "海論三曲中事",
+      "location": "卷上／海論三曲中事"
+    },
+    {
+      "category": "制度・用語",
+      "name": "醵（醵罰錢）",
+      "reading": "",
+      "description": "金を出し合うこと。同年の宴の醵、出し合いを怠る者への醵罰錢が詩の題材になった。",
+      "refs": [
+        "L120",
+        "L130",
+        "L141",
+        "L356"
+      ],
+      "refs_compact": "L120, L130, L141, L356",
+      "primary_chapter": "卷上",
+      "primary_subsection": "鄭舉舉",
+      "location": "卷上／鄭舉舉"
+    },
+    {
+      "category": "制度・用語",
+      "name": "打毷氉",
+      "reading": "",
+      "description": "京師で下第者を慰める宴（原注）。萊兒が下第した天水光遠のために毷氉した記事に見える。",
+      "refs": [
+        "L254"
+      ],
+      "refs_compact": "L254",
+      "primary_chapter": "卷上",
+      "primary_subsection": "楊妙兒",
+      "location": "卷上／楊妙兒"
+    },
+    {
+      "category": "制度・用語",
+      "name": "上巳",
+      "reading": "じょうし",
+      "description": "三月三日の節句。この日に曲水で禊を行い、住住は家の踏青に際して小鳳を拒んだ。",
+      "refs": [
+        "L471"
+      ],
+      "refs_compact": "L471",
+      "primary_chapter": "卷下",
+      "primary_subsection": "張住住",
+      "location": "卷下／張住住"
+    },
+    {
+      "category": "制度・用語",
+      "name": "禊",
+      "reading": "みそぎ",
+      "description": "水辺で穢れを祓う行事。上巳の日に親知と曲水で禊した。",
+      "refs": [
+        "L361"
+      ],
+      "refs_compact": "L361",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王團兒",
+      "location": "卷上／王團兒"
+    },
+    {
+      "category": "制度・用語",
+      "name": "踏青",
+      "reading": "とうせい",
+      "description": "春に野辺へ出て遊ぶ行事。上巳の日に住住の一家は踏青に出た。",
+      "refs": [
+        "L471",
+        "L473"
+      ],
+      "refs_compact": "L471, L473",
+      "primary_chapter": "卷下",
+      "primary_subsection": "張住住",
+      "location": "卷下／張住住"
+    },
+    {
+      "category": "制度・用語",
+      "name": "寒食",
+      "reading": "かんしょく",
+      "description": "清明の前、火を禁じて冷食する節句。佛奴が寒食に爭毬して窓辺に迫った。",
+      "refs": [
+        "L467"
+      ],
+      "refs_compact": "L467",
+      "primary_chapter": "卷下",
+      "primary_subsection": "張住住",
+      "location": "卷下／張住住"
+    },
+    {
+      "category": "制度・用語",
+      "name": "鬥雞",
+      "reading": "とうけい",
+      "description": "闘鶏。曲中に闘鶏を飼う者がおり、佛奴は常に彼らと親しかった。",
+      "refs": [
+        "L486"
+      ],
+      "refs_compact": "L486",
+      "primary_chapter": "卷下",
+      "primary_subsection": "張住住",
+      "location": "卷下／張住住"
+    },
+    {
+      "category": "制度・用語",
+      "name": "青蚨",
+      "reading": "せいふ",
+      "description": "銭の異称。王蘇蘇が李標を嘲る詩に「青蚨を留めて熱趕帰」とある。",
+      "refs": [
+        "L436"
+      ],
+      "refs_compact": "L436",
+      "primary_chapter": "卷上",
+      "primary_subsection": "王蘇蘇",
+      "location": "卷上／王蘇蘇"
+    },
+    {
+      "category": "制度・用語",
+      "name": "骨董",
+      "reading": "",
+      "description": "原文「『骨董』一聲即了矣」。意味は未詳。物音の擬音とも解されるが、確定しない。",
+      "refs": [
+        "L492"
+      ],
+      "refs_compact": "L492",
+      "primary_chapter": "卷下",
+      "primary_subsection": "張住住",
+      "location": "卷下／張住住"
+    },
+    {
+      "category": "制度・用語",
+      "name": "曲中",
+      "reading": "",
+      "description": "三曲の內部。曲中の諸子・曲中の唱えごとなど、北里の妓女社會を指す。",
+      "refs": [
+        "L024",
+        "L030",
+        "L044",
+        "L053",
+        "L057",
+        "L118",
+        "L144",
+        "L153",
+        "L167",
+        "L177",
+        "L359",
+        "L366",
+        "L388",
+        "L422",
+        "L444",
+        "L449",
+        "L486",
+        "L495",
+        "L496"
+      ],
+      "refs_compact": "L024, L030, L044, L053, L057, L118, L144, L153, L167, L177, L359, L366, L388, L422, L444, L449, L486, L495–L496",
+      "primary_chapter": "卷上",
+      "primary_subsection": "海論三曲中事",
+      "location": "卷上／海論三曲中事"
+    }
+  ]
+}
