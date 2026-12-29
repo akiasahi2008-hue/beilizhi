@@ -1,0 +1,206 @@
+{
+  "source_url": "https://zh.wikisource.org/zh-hant/北里志",
+  "api_url": "https://zh.wikisource.org/w/api.php",
+  "fetched_at_utc": "2026-12-29T05:23:32+00:00",
+  "license": "CC BY-SA 4.0（Wikisource）",
+  "pageid": 107885,
+  "title": "北里志",
+  "revid": 1342447,
+  "rev_timestamp": "2018-02-01T00:03:10Z",
+  "rev_user": "Liouxiao",
+  "rev_comment": "",
+  "touched": null,
+  "format_note": "原文/北里志.txt は <onlyinclude> 内を 1行＝1見出し/1段落 に整形。見出し記号は除去。割り注 {{*|（...）}} は括弧を残してインライン化。",
+  "stats": {
+    "line_count_total": 77,
+    "heading_count": 23,
+    "heading_count_h2": 4,
+    "heading_count_h3": 19,
+    "paragraph_count": 54,
+    "note_count": 38,
+    "body_chars": 9183,
+    "body_han_chars": 7577,
+    "body_other_chars": 1606,
+    "file_chars_without_newlines": 9263,
+    "h2_titles": [
+      "序",
+      "卷上",
+      "卷下",
+      "附錄"
+    ],
+    "h3_count": 19,
+    "sections": [
+      {
+        "title": "序",
+        "headings": [],
+        "paragraphs": 3,
+        "chars": 531,
+        "han_chars": 453,
+        "subsections": []
+      },
+      {
+        "title": "卷上",
+        "headings": [
+          "海論三曲中事",
+          "天水仙哥",
+          "楚兒",
+          "鄭舉舉",
+          "牙娘",
+          "顏令賓",
+          "楊妙兒",
+          "王團兒",
+          "俞洛真",
+          "王蘇蘇",
+          "王蓮蓮"
+        ],
+        "paragraphs": 37,
+        "chars": 6187,
+        "han_chars": 5073,
+        "subsections": [
+          {
+            "title": "海論三曲中事",
+            "paragraphs": 3,
+            "chars": 606,
+            "han_chars": 510
+          },
+          {
+            "title": "天水仙哥",
+            "paragraphs": 4,
+            "chars": 456,
+            "han_chars": 376
+          },
+          {
+            "title": "楚兒",
+            "paragraphs": 4,
+            "chars": 527,
+            "han_chars": 442
+          },
+          {
+            "title": "鄭舉舉",
+            "paragraphs": 2,
+            "chars": 616,
+            "han_chars": 493
+          },
+          {
+            "title": "牙娘",
+            "paragraphs": 1,
+            "chars": 282,
+            "han_chars": 231
+          },
+          {
+            "title": "顏令賓",
+            "paragraphs": 5,
+            "chars": 711,
+            "han_chars": 572
+          },
+          {
+            "title": "楊妙兒",
+            "paragraphs": 6,
+            "chars": 724,
+            "han_chars": 608
+          },
+          {
+            "title": "王團兒",
+            "paragraphs": 7,
+            "chars": 1447,
+            "han_chars": 1179
+          },
+          {
+            "title": "俞洛真",
+            "paragraphs": 3,
+            "chars": 513,
+            "han_chars": 411
+          },
+          {
+            "title": "王蘇蘇",
+            "paragraphs": 1,
+            "chars": 212,
+            "han_chars": 172
+          },
+          {
+            "title": "王蓮蓮",
+            "paragraphs": 1,
+            "chars": 93,
+            "han_chars": 79
+          }
+        ]
+      },
+      {
+        "title": "卷下",
+        "headings": [
+          "劉泰娘",
+          "張住住"
+        ],
+        "paragraphs": 8,
+        "chars": 1336,
+        "han_chars": 1097,
+        "subsections": [
+          {
+            "title": "劉泰娘",
+            "paragraphs": 1,
+            "chars": 191,
+            "han_chars": 158
+          },
+          {
+            "title": "張住住",
+            "paragraphs": 7,
+            "chars": 1145,
+            "han_chars": 939
+          }
+        ]
+      },
+      {
+        "title": "附錄",
+        "headings": [
+          "胡證尚書",
+          "北里不測堪戒二事",
+          "裴思謙狀元",
+          "鄭光業補袞",
+          "楊汝士尚書",
+          "鄭合敬先輩"
+        ],
+        "paragraphs": 6,
+        "chars": 1129,
+        "han_chars": 954,
+        "subsections": [
+          {
+            "title": "胡證尚書",
+            "paragraphs": 1,
+            "chars": 244,
+            "han_chars": 201
+          },
+          {
+            "title": "北里不測堪戒二事",
+            "paragraphs": 1,
+            "chars": 639,
+            "han_chars": 548
+          },
+          {
+            "title": "裴思謙狀元",
+            "paragraphs": 1,
+            "chars": 69,
+            "han_chars": 57
+          },
+          {
+            "title": "鄭光業補袞",
+            "paragraphs": 1,
+            "chars": 50,
+            "han_chars": 42
+          },
+          {
+            "title": "楊汝士尚書",
+            "paragraphs": 1,
+            "chars": 76,
+            "han_chars": 64
+          },
+          {
+            "title": "鄭合敬先輩",
+            "paragraphs": 1,
+            "chars": 51,
+            "han_chars": 42
+          }
+        ]
+      }
+    ]
+  }
+}
