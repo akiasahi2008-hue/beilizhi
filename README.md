@@ -10,10 +10,10 @@
 | フォルダ | 内容 |
 |---|---|
 | `原文/` | Wikisource から取得した原文（正本）と取得情報、行分割・行対応表。公開対象外。 |
-| `和訳/` | 現代日本語訳（原文1行＝和訳1行）と詩注記。本編ページはT2で作成。 |
-| `解説/` | 人物・地名・用語一覧（T1-3）と解説カードの編集元（T2で作成）。 |
+| `和訳/` | 現代日本語訳（原文1行＝和訳1行）と詩注記、本編ページ `和訳/index.html`（T2）。 |
+| `解説/` | 人物・地名・用語一覧（T1-3）と解説カード `解説/解説カード.json`（T2）。 |
 | `scripts/` | 取得・生成・検証・FTP スクリプト（ホワイトリスト方式）。公開対象外。 |
-| `assets/` | OGP画像など。 |
+| `assets/` | ページ用CSS（`page.css` は長安志 巻8 のスタイルを踏襲）と `custom.css`、OGP画像 `ogp.png`。 |
 
 ### 原文/ のファイル
 - `原文/北里志.txt` — 整形済み原文の正本（1行＝1見出しまたは1段落、全77行）。
@@ -61,7 +61,7 @@ MediaWiki API で「北里志」の最新版を取得し、`原文/北里志.txt
 
 ※ 上表は T0-2 時点（段落正本）の確定値。Phase 1 の行分割後の数値は下記を参照。
 
-### Phase 1 の成果物と件数（T1-1〜T1-3、ローカル実装・未commit）
+### Phase 1 の成果物と件数（T1-1〜T1-3、commit `af2cafe` で push 済み）
 | ファイル | 内容 |
 |---|---|
 | `原文/北里志_行分割.txt` | 584行の分割済み原文（各行を連結すると段落正本に復元一致） |
@@ -81,7 +81,40 @@ MediaWiki API で「北里志」の最新版を取得し、`原文/北里志.txt
 - 和訳: 584行すべて対応。原文段落54との復元不一致0。空訳0。
 - 人物地名用語: 妓女19・假母／関係者6・客／官人／文人46・住民／その他5・地名／施設23・制度／用語37。
 - 検証: `python scripts/validate_phase1.py` がエラー0。
-- 状態: Phase 1 はローカル実装のみ。**commit・push は所有者の指示待ち**。TASKS.md の T1-1〜T1-3 のチェックは所有者確認後に行う。
+- 状態: Phase 1 は commit `af2cafe5eeca7313fab20be0e21b5fc4b1517682` で `origin/main` へ push 済み（Issue #3 の指示による）。TASKS.md の T1-1〜T1-3 はチェック済み。
+
+### Phase 2 の成果物と件数（T2-1〜T2-4、公開指示により commit/push・FTP公開済み）
+| ファイル | 内容 |
+|---|---|
+| `和訳/index.html` | 北里志 和訳・解説ページ（単一HTML。CSS・JS・詩注記JSONを内蔵） |
+| `解説/解説カード.json` | 解説カード26枚の編集元データ（`scripts/build_cards.py` が生成） |
+| `assets/page.css` / `assets/custom.css` | 長安志 和訳/巻8.html のスタイルを出典明記の上で踏襲した基本CSSと北里志用の追加CSS |
+| `assets/ogp.png` | OGP / Twitter Card 用画像（1200x630、`scripts/build_ogp.py` が生成） |
+| `LICENSE` | 本プロジェクト成果物の CC BY-SA 4.0 ライセンスと原文出典・底本未確定の注記 |
+| `scripts/build_cards.py` | 解説カードJSONの生成 |
+| `scripts/build_page.py` | 和訳/index.html の生成（584行＋解説＋詩注記） |
+| `scripts/build_ogp.py` | OGP画像の生成 |
+| `scripts/validate.py` | Phase 1検証の再利用＋Phase 2総合検証（行対応・確定値・表示件数・旧数値・公開範囲） |
+| `scripts/ftp_upload_beilizhi.py` | FTPアップロード（ホワイトリスト方式、`--dry-run` 対応） |
+
+- 行: 584行（見出し23＝h2 4＋h3 19、散文383、詩行178）。注ブロックは6箇所・22行（うち詩 P05 の4行は詩ボックス表示、散文18行に `.is-note-block`）。
+- 詩: 35首。各行頭に作者・贈答相手・形式と「詩注記を見る」ボタン、右ペインに詩35首一覧と注記モーダル。
+- 解説: カード26枚＝概要3・地理6・制度6・人物5・用語3・詩1・出典2。人物・地名・用語は136項目（妓女19・假母／関係者6・客／官人／文人46・住民／その他5・地名／施設23・制度／用語37）を区分カード内に重複なく表示。
+- 根拠の区別: カード本文に「原文根拠（ev-source）」「他史料（ev-other）」「推定（ev-infer）」「未詳・校注（ev-note）」バッジを付け、根拠と推定を区別。バッジ数は原文根拠35・他史料2・推定9・未詳・校注6。
+- 括弧の表示: 原文表示は割り注35グループ（26行）を茶色の `.orig-note`。訳文はトップレベル括弧80グループのうち、原文の割り注に対応する34グループを `.orig-note`、残り46グループ＋入れ子2グループ＝48を訳者補足の `.tr-gloss` として青色表示（L362 の訳文括弧は訳者補足、原文の反切注は原注）。
+- ページ機能: 左ウィンドウ和訳本文（行クリック／Enterで原文表示）、右ウィンドウ解説カード（カテゴリ絞り込み・追従ON/OFF）、左右分割リサイザ、表示モード（本文のみ・左右分割・解説のみ）、文字サイズ（80〜140%、localStorage）、章目次（4章・19小見出し）、章・小見出しへ移動セレクト、パンくず（史書ポータル）、唐長安ミクロGIS・『長安志』巻八へのリンク、詩注記モーダル、`<noscript>` フォールバック。
+- メタ情報: title・description・canonical（https://aki-asahi.com/hobby/史書/北里志/index.html）・OGP（og:url/og:image=assets/ogp.png 1200x630 等）・Twitter Card（summary_large_image）・license meta（CC BY-SA 4.0／出典: Wikisource『北里志』）・出典カード（底本未確定の明記）。
+- 検証: `python scripts/validate.py` がエラー0（Phase 1検証の再利用＋Phase 2検証）。
+- FTP: 公開指示（Issue #3）により `scripts/ftp_upload_beilizhi.py` を実行。ホワイトリスト2件のみ（`和訳/index.html` → `/public_html/hobby/史書/北里志/index.html`、`assets/ogp.png` → `/public_html/hobby/史書/北里志/assets/ogp.png`）をアップロードし、リモートサイズ照合を実施。詳細は Issue #3 の公開報告を参照。
+- 生成・検証コマンド:
+  ```
+  python scripts/build_cards.py
+  python scripts/build_ogp.py
+  python scripts/build_page.py
+  python scripts/validate.py
+  python scripts/ftp_upload_beilizhi.py --dry-run
+  ```
+- 状態: Phase 2 は Issue #3 の公開指示（所有者承認済み・Muse検証済み）により commit・push・FTPアップロードを実施済み。`TASKS.md` の T2-1〜T2-4 はチェック済み。ポータル掲載（T3-2）と地図側の北里レイヤー（T3-3）は別タスクのため未実施。
 
 ## 禁止・注意（AGENTS.md より）
 - FTPアップロード・commit・push は所有者の明示指示があるまで行わない。

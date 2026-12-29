@@ -1,0 +1,499 @@
+/* 北里志 固有の追加スタイル（assets/page.css の後ろに結合して使用） */
+.toc-details {
+  margin: 0 0 22px 0;
+  border: 1px solid #d9c99e;
+  border-radius: 8px;
+  background-color: #fbf7ea;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+.toc-details > summary {
+  cursor: pointer;
+  padding: 8px 14px;
+  font-weight: bold;
+  color: #5c4614;
+  list-style-position: inside;
+}
+.toc-inner {
+  padding: 0 14px 12px;
+  border-top: 1px solid #e6dcc2;
+}
+.toc-chapters, .toc-subs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.toc-chapters > li {
+  margin-top: 8px;
+}
+.toc-chapters > li > a {
+  display: inline-block;
+  font-weight: bold;
+  color: #6b5010;
+  text-decoration: none;
+  border-bottom: 1px solid #d9c99e;
+  padding: 1px 4px;
+}
+.toc-subs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+  margin: 5px 0 2px 0;
+}
+.toc-subs a {
+  display: inline-block;
+  color: #4b4b4b;
+  text-decoration: none;
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: #f3ecd9;
+}
+.toc-subs a:hover, .toc-chapters > li > a:hover {
+  background: #e8d9b4;
+  color: #3d2f0b;
+}
+
+/* 訳者補足括弧と原文の割り注 */
+.tr-gloss {
+  background-color: #eef3f8;
+  border-bottom: 1px dashed #8aa0b5;
+  color: #33485c;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+.orig-note {
+  background-color: #f4ecd8;
+  border-bottom: 1px dotted #a8863d;
+  color: #5d4716;
+  padding: 0 2px;
+  border-radius: 2px;
+}
+.t-row.is-note-block {
+  background-color: #faf4e1;
+  border-left: 4px solid #c0a154;
+  border-radius: 0 6px 6px 0;
+  padding: 8px 12px 8px 14px;
+  margin-bottom: 1em;
+  font-size: 0.94em;
+}
+.note-badge {
+  display: inline-block;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  font-size: 10.5px;
+  font-weight: bold;
+  color: #6e5010;
+  background: #efe1bd;
+  border: 1px solid #d2bd87;
+  border-radius: 3px;
+  padding: 0 6px;
+  margin: 0 0 4px 0;
+  letter-spacing: 0.02em;
+}
+.t-row.is-heading.is-section-title {
+  margin-top: 2.2em;
+  margin-bottom: 1.2em;
+}
+.t-row.is-heading.is-section-title .translation-line {
+  font-size: 1.35em;
+  text-align: center;
+  border-top: 2px double #c0a154;
+  border-bottom: 1px solid #c0a154;
+  padding: 8px 0;
+  letter-spacing: 0.25em;
+}
+.t-row.is-heading.is-subheading {
+  margin-top: 1.9em;
+  margin-bottom: 0.7em;
+}
+.t-row.is-heading.is-subheading .translation-line {
+  font-size: 1.08em;
+  border-left: 5px solid #b08a2e;
+  padding-left: 10px;
+  color: #3b2c0c;
+}
+.t-row.is-poem {
+  margin-bottom: 0.1em;
+  background-color: #fcf8ec;
+  border-left: 3px solid #d9c99e;
+  border-right: 1px solid #ede1c5;
+  padding: 2px 12px;
+}
+.t-row.is-poem.is-poem-first {
+  margin-top: 1.1em;
+  border-top: 1px solid #e4d6b3;
+  border-radius: 6px 6px 0 0;
+  padding-top: 8px;
+}
+.t-row.is-poem.is-poem-last {
+  margin-bottom: 1.3em;
+  border-bottom: 1px solid #e4d6b3;
+  border-radius: 0 0 6px 6px;
+  padding-bottom: 8px;
+  margin-bottom: 1.5em;
+}
+.t-row.is-poem .translation-line {
+  text-indent: 0;
+  text-align: left;
+  font-family: 'Hiragino Mincho ProN', 'MS PMincho', 'MS Mincho', serif;
+  padding-left: 0.5em;
+  line-height: 1.95;
+}
+.poem-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: #5a4515;
+  margin: 4px 0 4px 0;
+}
+.poem-meta-badge {
+  font-weight: bold;
+  background: #efe1bd;
+  border: 1px solid #d2bd87;
+  border-radius: 3px;
+  padding: 1px 6px;
+  color: #5c4614;
+}
+.poem-note-btn {
+  font-family: inherit;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 2px 8px;
+  border: 1px solid #c0a154;
+  border-radius: 12px;
+  background: #fdfcf0;
+  color: #6b5010;
+  cursor: pointer;
+}
+.poem-note-btn:hover {
+  background: #b08a2e;
+  color: #fff;
+}
+
+/* 詩注記モーダル */
+.poem-modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  background: rgba(35, 26, 10, 0.45);
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+.poem-modal-overlay.is-visible { display: flex; }
+.poem-modal {
+  width: min(680px, 100%);
+  max-height: 86vh;
+  overflow-y: auto;
+  background: #fdfcf0;
+  border: 2px solid #c0a154;
+  border-radius: 10px;
+  box-shadow: 0 12px 44px rgba(0, 0, 0, 0.3);
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  line-height: 1.75;
+  color: #2b2b2b;
+}
+.poem-modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  position: sticky;
+  top: 0;
+  padding: 9px 16px;
+  background: #efe7d0;
+  border-bottom: 1px solid #c0a154;
+  z-index: 1;
+}
+.poem-modal-title {
+  font-weight: bold;
+  color: #5c4614;
+  margin: 0;
+  font-size: 1rem;
+}
+.poem-modal-close {
+  border: 1px solid #c0a154;
+  background: #fdfcf0;
+  color: #555;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 1px 9px;
+}
+.poem-modal-close:hover { background: #c0a154; color: #fff; }
+.poem-modal-body { padding: 14px 18px 18px; font-size: 0.9rem; }
+.poem-modal-body dl {
+  display: grid;
+  grid-template-columns: 8.2em 1fr;
+  gap: 6px 12px;
+  margin: 0;
+}
+.poem-modal-body dt {
+  font-weight: bold;
+  color: #6b5010;
+  font-size: 0.85em;
+}
+.poem-modal-body dd { margin: 0; }
+.poem-modal-original {
+  font-family: 'Hiragino Mincho ProN', 'MS PMincho', 'MS Mincho', serif;
+  font-size: 1.05rem;
+  background: #fbf7ea;
+  border-left: 3px solid #c0a154;
+  padding: 8px 12px;
+  white-space: pre-wrap;
+}
+
+/* 解説カード内の根拠・推定バッジ */
+.ev-badge {
+  display: inline-block;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  font-size: 10.5px;
+  font-weight: bold;
+  padding: 1px 6px;
+  border-radius: 999px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.ev-source { background: #e4f1e6; color: #1d5a2a; border: 1px solid #b9d8bf; }
+.ev-infer { background: #fdf0df; color: #8a4a08; border: 1px solid #e7c796; }
+.ev-note { background: #efe8d8; color: #5d4a1c; border: 1px solid #d6c69e; }
+.legend-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  font-size: 0.88em;
+  margin: 6px 0 10px;
+}
+.legend-item { display: inline-flex; align-items: center; gap: 4px; }
+
+/* 人物・地名・用語カード */
+.entity-group-title {
+  margin: 14px 0 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #e6dcc2;
+  font-size: 0.98em;
+  color: #5a4515;
+}
+.entity-group-title:first-child { margin-top: 0; }
+.entity-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(258px, 1fr));
+  gap: 9px;
+}
+.entity-card {
+  background: #fcfaf3;
+  border: 1px solid #e2d8be;
+  border-left: 3px solid #d2bd87;
+  border-radius: 7px;
+  padding: 8px 10px;
+  font-size: 0.84em;
+  line-height: 1.65;
+}
+.entity-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.entity-name { font-weight: bold; color: #2c2416; font-size: 1.02em; }
+.entity-reading { font-weight: normal; color: #777; font-size: 0.88em; margin-left: 3px; }
+.entity-meta { font-size: 0.86em; color: #7a6a48; margin-bottom: 4px; }
+.entity-desc { margin: 0 0 6px !important; font-size: 1em !important; }
+.entity-refs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.88em;
+  color: #6b5b38;
+}
+.line-ref {
+  font-family: inherit;
+  font-size: 0.86em;
+  font-weight: bold;
+  padding: 1px 6px;
+  border: 1px solid #c9b47c;
+  border-radius: 4px;
+  background: #f8f1df;
+  color: #6b5010;
+  cursor: pointer;
+  line-height: 1.45;
+}
+.line-ref:hover { background: #b08a2e; color: #fff; }
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 8px;
+  margin: 10px 0 4px;
+}
+.stat-box {
+  background: #fbf6e8;
+  border: 1px solid #e4d8bc;
+  border-radius: 6px;
+  padding: 7px 9px;
+  text-align: center;
+}
+.stat-num { display: block; font-size: 1.28em; font-weight: bold; color: #6b5010; line-height: 1.3; }
+.stat-label { display: block; font-size: 0.78em; color: #65583b; }
+
+.callout-infer {
+  background: #fdf6ea;
+  border-left: 4px solid #d49a4a;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  margin: 10px 0;
+}
+.callout-source {
+  background: #f3f8f1;
+  border-left: 4px solid #8fb791;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  margin: 10px 0;
+}
+.poem-note-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 7px;
+}
+.poem-note-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 7px;
+  background: #fcfaf3;
+  border: 1px solid #e2d8be;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 0.82em;
+  line-height: 1.5;
+}
+.poem-note-item .pn-id { font-weight: bold; color: #6b5010; }
+.poem-note-item .pn-form { color: #5c6b7a; background: #eef1f5; border-radius: 3px; padding: 0 4px; font-size: 0.9em; }
+.poem-note-item .pn-relation { flex-basis: 100%; color: #333; }
+.footer-license {
+  margin-top: 18px;
+  font-size: 0.86em;
+  color: #555;
+  line-height: 1.75;
+  text-align: left;
+}
+.footer-license a { color: #8b6914; }
+/* カテゴリバッジ（北里志で追加） */
+.cat-geo { background-color: #e4f0f8; color: #1f4f73; }
+.cat-inst { background-color: #f8ecd9; color: #7a4a09; }
+.cat-poem { background-color: #f3e8f6; color: #5a2c6b; }
+.cat-source { background-color: #e9ecef; color: #3f4a55; }
+.ev-other { background: #e6eef8; color: #1f4f73; border: 1px solid #b9d0e6; }
+
+/* 導入バナー内の凡例 */
+.banner-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin-top: 10px;
+  font-size: 0.84em;
+  line-height: 1.6;
+}
+.banner-legend .legend-item { display: inline-flex; align-items: center; gap: 4px; color: #4b3f22; }
+
+/* 本文ヘッダ・目次 */
+.work-header { margin-bottom: 16px; }
+.work-kicker {
+  margin: 0 0 2px 0;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  font-size: 0.8em;
+  color: #8b6914;
+  font-weight: bold;
+  letter-spacing: 0.04em;
+  text-align: left;
+  text-indent: 0;
+}
+.toc-details > summary { font-size: 0.95em; }
+.toc-chapter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+}
+.toc-count {
+  font-size: 0.78em;
+  color: #7a6a48;
+  white-space: nowrap;
+}
+.toc-subs .toc-sub-link.is-current { background: #e8d9b4; }
+.display-legend {
+  margin: 0 0 18px 0;
+  padding: 8px 12px;
+  background: #fbf7ea;
+  border: 1px solid #e2d6b6;
+  border-radius: 6px;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  font-size: 0.82em;
+  line-height: 1.65;
+  color: #4a3d20;
+}
+.display-legend .legend-row { margin: 0; }
+
+/* 詩・注ブロック内の補助表示 */
+.t-row.is-note-block .poem-meta { margin-left: 0; }
+.poem-meta .poem-meta-sep { color: #b3a279; }
+.poem-meta .poem-author { font-weight: bold; color: #3b2c0c; }
+.note-badge + .translation-line { margin-top: 0; }
+
+/* リンクボタン */
+.gis-link-btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background: #6b5010;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.92em;
+  border: 1px solid #57400a;
+}
+.gis-link-btn:hover { background: #8a6a18; }
+.comm-card-body .linked-list { list-style: disc; font-size: 0.93em; line-height: 1.8; }
+.comm-card-body .linked-list a { color: #6b5010; font-weight: bold; }
+
+/* 詩注記モーダルの追加要素 */
+.poem-modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed #d9c99e;
+}
+.poem-note-item .pn-jump { font-size: 0.82em; padding: 1px 6px; }
+.poem-note-item .pn-relation { flex-basis: 100%; font-size: 0.92em; color: #3a3222; }
+
+/* JavaScript 無効時の表示 */
+.noscript-banner {
+  margin: 0;
+  padding: 8px 16px;
+  background: #fff6d9;
+  border-bottom: 1px solid #d9c99e;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', sans-serif;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #5a4515;
+}
+@media (max-width: 900px) {
+  .t-row.is-heading.is-section-title .translation-line { font-size: 1.18em; }
+  .entity-grid, .poem-note-list { grid-template-columns: 1fr; }
+  .poem-modal-body dl { grid-template-columns: 1fr; gap: 2px 0; }
+  .poem-modal-body dt { margin-top: 6px; }
+  .toc-subs { gap: 3px 4px; }
+}
